@@ -41,6 +41,7 @@ cd ~/UERANSIM/build
 - **default-nssai:** Default Configured NSSAI for this UE device. Content of the NSSAI is already explained above.
 - **integrity/ciphering:** Here you can set supported integrity and ciphering algorithm for this specific UE. Normally UERANSIM supports all of the algorithms but you can disable some of them manually by this configuration.
 - **integrityMaxRate:** This fields specifies the integrity protection maximum data rate for user plane for this UE. Possible values are `64kbps` and `full` as specified by TS 24.501.
+- **tunName:** You can customize the name of the auto created TUN interface. Given value specifies a prefix for the actual name. This value is optional (Default is uesimtun)
 
 ### gNB Configuration
 
